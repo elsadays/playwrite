@@ -1,0 +1,318 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e4]:
+    - generic [ref=e7]:
+      - generic [ref=e8]:
+        - generic [ref=e10] [cursor=pointer]: 
+        - img "Klikit" [ref=e12] [cursor=pointer]
+      - navigation [ref=e14]:
+        - list [ref=e15]:
+          - generic [ref=e16]: Orders
+          - listitem [ref=e17]:
+            - button " Overview" [ref=e18] [cursor=pointer]:
+              - generic [ref=e21]: 
+              - link "Overview" [ref=e23]:
+                - /url: /oni
+          - listitem [ref=e24]:
+            - button " Amend" [ref=e25] [cursor=pointer]:
+              - generic [ref=e28]: 
+              - link "Amend" [ref=e30]:
+                - /url: /order-amender
+          - generic [ref=e31]: Menu
+          - listitem [ref=e32]:
+            - button " Menu" [ref=e33] [cursor=pointer]:
+              - generic [ref=e36]: 
+              - link "Menu" [ref=e38]:
+                - /url: /menu-v2
+          - listitem [ref=e39]:
+            - button " Inventory" [ref=e40] [cursor=pointer]:
+              - generic [ref=e43]: 
+              - link "Inventory" [ref=e45]:
+                - /url: /inventory/report
+          - generic [ref=e46]: Marketing
+          - listitem [ref=e47]:
+            - button " Webshop" [ref=e48] [cursor=pointer]:
+              - generic [ref=e51]: 
+              - link "Webshop" [ref=e53]:
+                - /url: /webshop
+          - listitem [ref=e54]:
+            - button " Links" [ref=e55] [cursor=pointer]:
+              - generic [ref=e58]: 
+              - link "Links" [ref=e60]:
+                - /url: /links
+          - listitem [ref=e61]:
+            - button " Promo" [ref=e62] [cursor=pointer]:
+              - generic [ref=e65]: 
+              - link "Promo" [ref=e67]:
+                - /url: /promo
+          - listitem [ref=e68]:
+            - button " Campaign" [ref=e69] [cursor=pointer]:
+              - generic [ref=e72]: 
+              - link "Campaign" [ref=e74]:
+                - /url: /campaign
+          - listitem [ref=e75]:
+            - button " Loyalty" [ref=e76] [cursor=pointer]:
+              - generic [ref=e79]: 
+              - link "Loyalty" [ref=e81]:
+                - /url: /loyalty
+          - listitem [ref=e82]:
+            - button " Reservation" [ref=e83] [cursor=pointer]:
+              - generic [ref=e86]: 
+              - link "Reservation" [ref=e88]:
+                - /url: /reservation
+          - listitem [ref=e89]:
+            - button " Customer Hub" [ref=e90] [cursor=pointer]:
+              - generic [ref=e93]: 
+              - link "Customer Hub" [ref=e95]:
+                - /url: /customers
+          - listitem [ref=e96]:
+            - button " White Label" [ref=e97] [cursor=pointer]:
+              - generic [ref=e100]: 
+              - link "White Label" [ref=e102]:
+                - /url: /whitelabel
+          - generic [ref=e103]:
+            - generic [ref=e104]: Analytics
+            - listitem [ref=e105]:
+              - button " Overview" [ref=e106] [cursor=pointer]:
+                - generic [ref=e109]: 
+                - link "Overview" [ref=e111]:
+                  - /url: /analytics
+            - listitem [ref=e112]:
+              - button " Activities" [ref=e113] [cursor=pointer]:
+                - generic [ref=e116]: 
+                - link "Activities" [ref=e118]:
+                  - /url: /activities
+            - listitem [ref=e119]:
+              - button " Live Monitor" [ref=e120] [cursor=pointer]:
+                - generic [ref=e123]: 
+                - link "Live Monitor" [ref=e125]:
+                  - /url: /live-monitor
+          - generic [ref=e126]: Integration
+          - listitem [ref=e127]:
+            - button " Integration Status" [ref=e128] [cursor=pointer]:
+              - generic [ref=e131]: 
+              - link "Integration Status" [ref=e133]:
+                - /url: /integration-status
+          - button " POS Mapping" [ref=e134] [cursor=pointer]:
+            - listitem [ref=e135]:
+              - button " POS Mapping" [ref=e136]:
+                - generic [ref=e139]: 
+                - generic [ref=e140]: POS Mapping
+          - listitem [ref=e141]:
+            - button " Aggregators" [ref=e142] [cursor=pointer]:
+              - generic [ref=e145]: 
+              - link "Aggregators" [ref=e147]:
+                - /url: /provider
+          - listitem [ref=e148]:
+            - button " 3PL Integration" [ref=e149] [cursor=pointer]:
+              - generic [ref=e152]: 
+              - link "3PL Integration" [ref=e154]:
+                - /url: /provider-integration
+          - listitem [ref=e155]:
+            - button " Webhooks" [ref=e156] [cursor=pointer]:
+              - generic [ref=e159]: 
+              - link "Webhooks" [ref=e161]:
+                - /url: /webhooks
+          - listitem [ref=e162]:
+            - button " Payment Integration" [ref=e163] [cursor=pointer]:
+              - generic [ref=e166]: 
+              - link "Payment Integration" [ref=e168]:
+                - /url: /payment-integration
+          - listitem [ref=e169]:
+            - button " Rating & Review" [ref=e170] [cursor=pointer]:
+              - generic [ref=e173]: 
+              - link "Rating & Review" [ref=e175]:
+                - /url: /rating-review-integration
+          - listitem [ref=e176]:
+            - button " Menu Pulling" [ref=e177] [cursor=pointer]:
+              - generic [ref=e180]: 
+              - link "Menu Pulling" [ref=e182]:
+                - /url: /menu-pulling
+          - generic [ref=e183]:
+            - generic [ref=e184]: Config
+            - listitem [ref=e185]:
+              - button " Business" [ref=e186] [cursor=pointer]:
+                - generic [ref=e189]: 
+                - link "Business" [ref=e191]:
+                  - /url: /business
+            - listitem [ref=e192]:
+              - button " Brand" [ref=e193] [cursor=pointer]:
+                - generic [ref=e196]: 
+                - link "Brand" [ref=e198]:
+                  - /url: /brand
+            - listitem [ref=e199]:
+              - button " Location" [ref=e200] [cursor=pointer]:
+                - generic [ref=e203]: 
+                - link "Location" [ref=e205]:
+                  - /url: /location
+            - listitem [ref=e206]:
+              - button " Mirror Order" [ref=e207] [cursor=pointer]:
+                - generic [ref=e210]: 
+                - link "Mirror Order" [ref=e212]:
+                  - /url: /mirror-order
+            - listitem [ref=e213]:
+              - button " Add Order Config" [ref=e214] [cursor=pointer]:
+                - generic [ref=e217]: 
+                - link "Add Order Config" [ref=e219]:
+                  - /url: /add-order-config/payment-methods
+            - listitem [ref=e220]:
+              - button " Printer Settings" [ref=e221] [cursor=pointer]:
+                - generic [ref=e224]: 
+                - link "Printer Settings" [ref=e226]:
+                  - /url: /printer-profiles
+            - listitem [ref=e227]:
+              - button " Image Manager" [ref=e228] [cursor=pointer]:
+                - generic [ref=e231]: 
+                - link "Image Manager" [ref=e233]:
+                  - /url: /image-manager
+            - listitem [ref=e234]:
+              - button " User" [ref=e235] [cursor=pointer]:
+                - generic [ref=e238]: 
+                - link "User" [ref=e240]:
+                  - /url: /user
+            - listitem [ref=e241]:
+              - button " Billing" [ref=e242] [cursor=pointer]:
+                - generic [ref=e245]: 
+                - link "Billing" [ref=e247]:
+                  - /url: /invoice/
+            - listitem [ref=e248]:
+              - button " Role" [ref=e249] [cursor=pointer]:
+                - generic [ref=e252]: 
+                - link "Role" [ref=e254]:
+                  - /url: /role
+            - listitem [ref=e255]:
+              - button " Permission" [ref=e256] [cursor=pointer]:
+                - generic [ref=e259]: 
+                - link "Permission" [ref=e261]:
+                  - /url: /permission
+            - listitem [ref=e262]:
+              - button " Feature Access" [ref=e263] [cursor=pointer]:
+                - generic [ref=e266]: 
+                - link "Feature Access" [ref=e268]:
+                  - /url: /feature-access
+          - generic [ref=e269]:
+            - generic [ref=e270]: Copyright © KLIKIT PTE LTD.
+            - generic [ref=e271]: All Rights Reserved
+            - generic [ref=e272]: v3.3.2
+    - generic [ref=e273]:
+      - generic [ref=e274]:
+        - generic [ref=e275]: Menu
+        - generic [ref=e276]:
+          - generic [ref=e278] [cursor=pointer]: E
+          - generic [ref=e279] [cursor=pointer]: Elsaday Sianturi
+          - generic [ref=e280] [cursor=pointer]: 
+        - generic: 
+      - generic [ref=e282]:
+        - generic [ref=e283]:
+          - generic [ref=e284]:
+            - generic [ref=e285]:
+              - generic [ref=e286]:
+                - paragraph [ref=e287]: Menu Mode
+                - generic [ref=e288]: 
+              - generic [ref=e289]:
+                - button " Business" [ref=e290] [cursor=pointer]:
+                  - generic [ref=e291]: 
+                  - paragraph [ref=e292]: Business
+                - button " Store" [ref=e293] [cursor=pointer]:
+                  - generic [ref=e294]: 
+                  - paragraph [ref=e295]: Store
+            - generic [ref=e296]:
+              - generic [ref=e298]: Business
+              - generic [ref=e299] [cursor=pointer]:
+                - generic [ref=e300]:
+                  - generic: 764. Mangolu Bizz
+                - generic [ref=e301]: 
+          - generic [ref=e302]:
+            - generic [ref=e303]:
+              - button "Sync Status" [ref=e304] [cursor=pointer]
+              - generic: 
+            - button " Bulk Upload" [ref=e305] [cursor=pointer]:
+              - generic [ref=e306]: 
+              - text: Bulk Upload
+            - text:      
+        - generic [ref=e308]:
+          - generic [ref=e309]:
+            - generic [ref=e310]:
+              - button "Menus" [active] [ref=e311] [cursor=pointer]
+              - button "Categories" [ref=e312] [cursor=pointer]
+              - button "Items" [ref=e313] [cursor=pointer]
+              - button "Modifier Groups" [ref=e314] [cursor=pointer]
+              - button "Templates" [ref=e315] [cursor=pointer]
+            - generic [ref=e316]:
+              - generic [ref=e317]:
+                - generic [ref=e318]: 
+                - textbox "Search Menus" [ref=e321]
+              - generic [ref=e322]:
+                - button "Publish " [ref=e323] [cursor=pointer]:
+                  - generic [ref=e324]:
+                    - paragraph [ref=e325]: Publish
+                    - generic [ref=e326]: 
+                - generic:  
+              - generic [ref=e327]:
+                - button "Reset " [ref=e328] [cursor=pointer]:
+                  - generic [ref=e329]:
+                    - paragraph [ref=e330]: Reset
+                    - generic [ref=e331]: 
+                - text:  
+              - button " Add New" [ref=e332] [cursor=pointer]:
+                - generic [ref=e333]: 
+                - paragraph [ref=e334]: Add New
+          - generic [ref=e336]:
+            - generic [ref=e337]:
+              - generic [ref=e338]:
+                - generic [ref=e339]:
+                  - paragraph [ref=e343]: Menu List
+                  - generic [ref=e344]:
+                    - button "Populate " [disabled] [ref=e345]:
+                      - generic [ref=e346]:
+                        - paragraph [ref=e347]: Populate
+                        - generic [ref=e348]: 
+                    - text: 
+                - generic [ref=e349]:
+                  - generic [ref=e351] [cursor=pointer]: 
+                  - text:    
+              - list [ref=e352]:
+                - paragraph [ref=e356]: 1005. Saksang
+                - generic [ref=e357]:
+                  - generic [ref=e358] [cursor=pointer]:
+                    - checkbox [checked]
+                  - generic [ref=e360]:
+                    - generic [ref=e362] [cursor=pointer]: 
+                    - text:    
+                - text:                        
+                - paragraph [ref=e366]: 1006. Arsik
+                - generic [ref=e367]:
+                  - generic [ref=e368] [cursor=pointer]:
+                    - checkbox [checked]
+                  - generic [ref=e370]:
+                    - generic [ref=e372] [cursor=pointer]: 
+                    - text:    
+                - text:                        
+                - paragraph [ref=e376]: 1008. Sambal rias
+                - generic [ref=e377]:
+                  - generic [ref=e378] [cursor=pointer]:
+                    - checkbox [checked]
+                  - generic [ref=e380]:
+                    - generic [ref=e382] [cursor=pointer]: 
+                    - text:    
+                - text:                        
+                - paragraph [ref=e386]: 1009. Sambal tuktuk
+                - generic [ref=e387]:
+                  - generic [ref=e388] [cursor=pointer]:
+                    - checkbox [checked]
+                  - generic [ref=e390]:
+                    - generic [ref=e392] [cursor=pointer]: 
+                    - text:    
+                - text:                        
+            - generic [ref=e393]:
+              - generic [ref=e394]:
+                - paragraph [ref=e395]: Menu Details
+                - text:       
+              - generic [ref=e398]:
+                - img "Pheww! There’s nothing here, yet" [ref=e399]
+                - paragraph [ref=e400]: Pheww! There’s nothing here, yet
+            - text:         
+  - img
+```
